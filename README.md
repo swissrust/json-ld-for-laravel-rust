@@ -115,9 +115,9 @@ let page = json_ld::graph([
 | `to_script()` | the whole `<script>` element | a template that writes the head. Output it without escaping. |
 | `to_html_safe_json()` | the JSON inside of it | a page that writes the element itself, such as a React component |
 | `to_json()` | plain JSON | an API's answer. **Not** for HTML. |
-| `to_value()` | a `serde_json::Value` | everything else |
+| `to_value()` | a `serde_json::Value` | working with the data in Rust. **Not** for HTML, not even through `JSON.stringify`. |
 
-With Inertia and React, pass the JSON as a prop and write the element in the page's head:
+With Inertia and React, pass `to_html_safe_json()` as a text prop and write the element in the page's head:
 
 ```tsx
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
