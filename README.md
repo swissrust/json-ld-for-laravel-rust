@@ -134,6 +134,12 @@ Two rules to know before you start:
 - **Describe what is on the page.** Structured data for content a visitor can't see is against the search engines' guidelines.
 - **Properties are written in the order of the alphabet**, not in the order you set them. Readers of JSON-LD don't care.
 
+## AI agents
+
+The repository ships an [agent skill](skills/json-ld/SKILL.md) that tells coding agents how to use this package. Copy `skills/json-ld` into your application's `.agents/skills/` directory.
+
+The package has no service provider and no tools of its own: it is a plain library, and an agent that writes code with it needs nothing else.
+
 ## License
 
 JSON-LD for Laravel Rust is open-source software licensed under the [MIT license](LICENSE.md).
